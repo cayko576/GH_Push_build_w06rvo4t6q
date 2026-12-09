@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#A9C7FF</color>
+    <color name="brand_on_primary">#002F65</color>
+    <color name="brand_container">#0F3B73</color>
+    <color name="brand_on_container">#D6E3FF</color>
+    <color name="ok_green">#66BB6A</color>
+    <color name="warn_orange">#FFA726</color>
+    <color name="err_red">#EF5350</color>
+    <color name="idle_grey">#BDBDBD</color>
+</resources>

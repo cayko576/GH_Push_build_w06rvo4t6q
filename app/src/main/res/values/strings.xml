@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OTG Music Pusher</string>
+
+    <string name="nav_connect">Kết nối</string>
+    <string name="nav_files">Nhạc</string>
+    <string name="nav_push">Truyền</string>
+
+    <string name="sec_status">TRẠNG THÁI KẾT NỐI</string>
+    <string name="sec_devices">CHI TIẾT THIẾT BỊ</string>
+    <string name="sec_target">MÁY NGHE NHẠC ĐÍCH</string>
+    <string name="sec_summary">TÓM TẮT</string>
+    <string name="sec_progress">TIẾN TRÌNH</string>
+    <string name="sec_log">NHẬT KÝ</string>
+
+    <string name="btn_permission">Cấp quyền</string>
+    <string name="btn_scan">Quét lại</string>
+    <string name="btn_pick_target">Chọn máy nghe nhạc</string>
+    <string name="hint_subfolder">Thư mục con trên máy nghe nhạc</string>
+    <string name="helper_subfolder">Để trống = thư mục gốc</string>
+
+    <string name="btn_add_files">Thêm file</string>
+    <string name="btn_add_folder">Thêm thư mục</string>
+    <string name="btn_toggle_all">Chọn / bỏ hết</string>
+    <string name="btn_clear_all">Xóa hết</string>
+    <string name="cb_all_files">Hiện mọi loại file (lrc, cue, ảnh bìa…)</string>
+    <string name="empty_files">Chưa có file nào.\nBấm Thêm file hoặc Thêm thư mục.</string>
+    <string name="cd_remove">Xóa khỏi danh sách</string>
+
+    <string name="btn_push">Bắt đầu đẩy</string>
+    <string name="btn_cancel">Dừng</string>
+</resources>
